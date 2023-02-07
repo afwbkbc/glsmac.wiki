@@ -2,6 +2,7 @@ Note: only screenshots of up-to-date functionality are kept here (to avoid confu
 
 ![Screenshot_2023-02-07_22-39-23](https://user-images.githubusercontent.com/7736265/217361377-1824051f-77f8-494e-99c4-ad8a77bb8297.png)
 ![Screenshot_2023-02-07_22-47-26](https://user-images.githubusercontent.com/7736265/217361943-bc7d854a-797b-45ca-a198-4dbf50b6573e.png)
+![Screenshot_2023-02-07_23-11-08](https://user-images.githubusercontent.com/7736265/217366453-30e41160-b476-4d9f-ba0c-2cccdd87cd1c.png)
 ![Screenshot_2023-02-07_22-48-14](https://user-images.githubusercontent.com/7736265/217362087-9eed36a6-bb34-494f-8810-93cb06128db9.png)
 ![Screenshot_2023-02-07_22-53-35](https://user-images.githubusercontent.com/7736265/217363333-c81eb61a-f3ba-49ed-980c-2a96bd57c3cb.png)
 ![Screenshot_2023-02-07_22-46-35](https://user-images.githubusercontent.com/7736265/217361774-2f249a72-b0c0-48b8-877a-87fd00aa16e9.png)
