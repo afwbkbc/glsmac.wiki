@@ -2,7 +2,7 @@ Note: only screenshots of up-to-date functionality are kept here (to avoid confu
 
 No specific order.
 
-To enlarge: Right-click -> Open in new tab.
+To enlarge: Right-click -> Open image in new tab.
 
 ![Screenshot_2023-02-07_22-39-23](https://user-images.githubusercontent.com/7736265/217361377-1824051f-77f8-494e-99c4-ad8a77bb8297.png)
 ![Screenshot_2023-02-07_22-47-26](https://user-images.githubusercontent.com/7736265/217361943-bc7d854a-797b-45ca-a198-4dbf50b6573e.png)
