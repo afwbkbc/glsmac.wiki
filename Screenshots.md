@@ -1,6 +1,6 @@
 For more screenshots (especially old history) check #screenshots channel on discord.
 
-No specific order, usually newer ones come first.
+Newer ones come first.
 
 To enlarge: Right-click -> Open image in new tab.
 
