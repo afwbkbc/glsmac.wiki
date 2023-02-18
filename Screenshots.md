@@ -1,4 +1,4 @@
-For more screenshots (especially old history) check #screenshots channel on discord.
+For more screenshots (especially early history) check #screenshots channel on discord.
 
 Newer ones come first.
 
