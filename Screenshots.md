@@ -2,7 +2,7 @@ For more screenshots check #screenshots channel on discord.
 
 To enlarge: Right-click -> Open image in new tab.
 
-![Screenshot_2023-02-07_22-39-23](https://user-images.githubusercontent.com/7736265/217361377-1824051f-77f8-494e-99c4-ad8a77bb8297.png)
+![Screenshot_2023-03-31_23-16-19](https://user-images.githubusercontent.com/7736265/229227161-d7909873-f156-4d8f-a3ec-0180fefdac47.png)
 
 ![Screenshot_2023-03-31_17-46-37](https://user-images.githubusercontent.com/7736265/229155244-9e3ec8bc-6cf6-4bb7-9d1d-ba7aba8f37dd.png)
 ![Screenshot_2023-03-31_17-44-50](https://user-images.githubusercontent.com/7736265/229155251-dff4ff46-bd17-4f35-b72a-6bb6aaee6c2b.png)
