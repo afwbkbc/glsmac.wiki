@@ -10,6 +10,9 @@ To enlarge: Right-click -> Open image in new tab.
 
 ![Screenshot_2023-03-24_02-26-31](https://user-images.githubusercontent.com/7736265/229155811-da81718d-8f4f-499d-ae39-f459c0741a0f.png)
 ![Screenshot_2023-03-28_03-44-16](https://user-images.githubusercontent.com/7736265/229155683-bc3eba25-2f6e-406e-a9be-914f621b2569.png)
+
+![image](https://github.com/afwbkbc/glsmac/assets/7736265/803e89cd-3da0-45ae-9dc8-a1f3af819fce)
+
 ![Screenshot_2023-03-26_22-24-36](https://user-images.githubusercontent.com/7736265/229155727-eb829f6a-a42e-4fd4-8f58-f197350f0648.png)
 ![github-preview-min](https://user-images.githubusercontent.com/7736265/229156232-fd517a3e-62c5-4b94-af8e-3ce3a142c7a0.png)
 ![Screenshot_2023-03-31_17-57-22](https://user-images.githubusercontent.com/7736265/229156490-dba0a3b7-c4a7-44ed-ac1b-f23f53ec7e11.png)
