@@ -2,14 +2,19 @@ For more screenshots check #screenshots channel on discord.
 
 To enlarge: Right-click -> Open image in new tab.
 
-![Screenshot_2023-03-31_23-16-19](https://user-images.githubusercontent.com/7736265/229227161-d7909873-f156-4d8f-a3ec-0180fefdac47.png)
+![image](https://github.com/afwbkbc/glsmac/assets/7736265/54efbf7b-780d-46a9-8e58-111b1d5b2f9c)
 
 ![Screenshot_2023-03-31_17-46-37](https://user-images.githubusercontent.com/7736265/229155244-9e3ec8bc-6cf6-4bb7-9d1d-ba7aba8f37dd.png)
 ![Screenshot_2023-03-31_17-44-50](https://user-images.githubusercontent.com/7736265/229155251-dff4ff46-bd17-4f35-b72a-6bb6aaee6c2b.png)
 ![Screenshot_2023-03-31_17-43-41](https://user-images.githubusercontent.com/7736265/229155255-a488ed40-d2f2-43ea-a5b9-dc3e1013f3d0.png)
 
+![image](https://github.com/afwbkbc/glsmac/assets/7736265/e283e525-da63-4a68-b2bd-8bfa3d495b11)
+
 ![Screenshot_2023-03-24_02-26-31](https://user-images.githubusercontent.com/7736265/229155811-da81718d-8f4f-499d-ae39-f459c0741a0f.png)
 ![Screenshot_2023-03-28_03-44-16](https://user-images.githubusercontent.com/7736265/229155683-bc3eba25-2f6e-406e-a9be-914f621b2569.png)
+
+![image](https://github.com/afwbkbc/glsmac/assets/7736265/eaf26cea-6080-4b98-98fa-333cb166e918)
+![image](https://github.com/afwbkbc/glsmac/assets/7736265/68070501-a620-4a5e-a468-48aad7e48c9b)
 
 ![image](https://github.com/afwbkbc/glsmac/assets/7736265/803e89cd-3da0-45ae-9dc8-a1f3af819fce)
 
