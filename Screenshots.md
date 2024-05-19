@@ -10,6 +10,7 @@ To enlarge: Right-click -> Open image in new tab.
 
 ![image](https://github.com/afwbkbc/glsmac/assets/7736265/59bb5596-c8f2-44a6-8794-15107d83b8fc)
 ![image](https://github.com/afwbkbc/glsmac/assets/7736265/3a270f1c-b4e5-48a9-9fa1-23cc6d52e447)
+![image](https://github.com/afwbkbc/glsmac/assets/7736265/8b174ec0-686c-4015-9f36-707a74d3523a)
 
 
 ![2024-02-19-001444_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/43b81efc-742c-41b3-96dc-5af47cae0fb1)
