@@ -12,6 +12,18 @@ To enlarge: Right-click -> Open image in new tab.
 ![image](https://github.com/afwbkbc/glsmac/assets/7736265/3a270f1c-b4e5-48a9-9fa1-23cc6d52e447)
 ![image](https://github.com/afwbkbc/glsmac/assets/7736265/8b174ec0-686c-4015-9f36-707a74d3523a)
 
+![2024-06-30-211602_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/1c20ee6a-f2fe-4669-b5ba-6e04b72ad27c)
+![2024-06-30-211501_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/6f4339f7-4250-42fd-bfa4-5f0436517eb8)
+![2024-06-30-211423_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/a00086ef-6744-4100-84e3-610cc91217ca)
+![2024-06-30-211335_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/92270f37-2833-4a81-bc33-1f757784bf33)
+![2024-06-30-211320_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/8c693472-d916-43ab-9b95-cc6e72943314)
+![2024-06-30-211255_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/8fbcedbf-5347-4f6a-a02b-db1f2d31a4b1)
+![2024-06-30-211244_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/f0a8fa33-2aba-4e62-92cb-ca8c71899c88)
+![2024-06-30-211207_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/cf41a210-351a-4d28-a58e-eedc5688a464)
+![2024-06-30-211138_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/f7a54676-c7a6-499c-88c8-1cd081cb3233)
+![2024-06-30-211055_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/11e416c8-7150-4052-a8b9-9cc5265a8ef2)
+![2024-06-30-211037_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/2dbc4579-dd1d-4780-86c1-22e3650a470b)
+![2024-06-30-211020_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/f13459f7-4639-4ff5-ac7e-19a4604ce466)
 
 ![2024-02-19-001444_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/43b81efc-742c-41b3-96dc-5af47cae0fb1)
 ![2024-02-19-001500_1920x1080_scrot](https://github.com/afwbkbc/glsmac/assets/7736265/54b3cea3-6bff-4c46-89eb-18e0607fe627)
